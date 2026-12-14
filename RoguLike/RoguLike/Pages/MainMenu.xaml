@@ -1,0 +1,17 @@
+﻿<Page x:Class="RogulikeGame.Pages.MainMenu"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:RogulikeGame.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MainMenu">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Stretch">
+            <TextBlock Text="RogueLike" FontSize="67" Margin="10,10,10,10" FontFamily="Gadugi" FontWeight="ExtraBlack" HorizontalAlignment="Center"/>
+            <Button MinHeight="100" MaxWidth="300" Margin="20,20,20,20" BorderBrush="Coral" BorderThickness="10,10,10,10" Content="Play" FontSize="35" FontWeight="ExtraBlack" Click="Button_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>

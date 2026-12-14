@@ -1,0 +1,35 @@
+﻿<Page x:Class="RogulikeGame.Pages.Game"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:RogulikeGame.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Game">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="4*" />
+            <RowDefinition Height="2*" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="{Binding floor}" FontSize="25" Grid.Column="0" Grid.Row="0"/>
+        <WrapPanel Grid.Row="0" Grid.Column="1" Orientation="Horizontal">
+            <TextBlock  Text="HP" Grid.Column="1" Grid.Row="0" FontSize="40" />
+            <ProgressBar Grid.Column="1" Grid.Row="0" MaxHeight="30" MinWidth="300" Margin="15" Value="{Binding Health}"  />
+        </WrapPanel>
+
+        <StackPanel x:Name="Gass" Grid.Column="0" Grid.Row="1" Grid.ColumnSpan="2" Background="Coral" HorizontalAlignment="Center" MinWidth="290" Orientation="Vertical" >
+            
+            
+
+        </StackPanel>
+    </Grid>
+</Page>
